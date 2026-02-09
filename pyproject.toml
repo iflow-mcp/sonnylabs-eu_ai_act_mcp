@@ -3,7 +3,7 @@ requires = ["setuptools>=42"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "eu_ai_act_mcp"
+name = "iflow-mcp_sonnylabs-eu_ai_act_mcp"
 version = "0.1.0"
 authors = [
   { name = "Liana" },
